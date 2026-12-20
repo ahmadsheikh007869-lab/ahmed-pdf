@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# Build & deploy outputs
+dist/
+.vercel/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+**/.DS_Store
+*.log
+
+# Local design parity scratch folder
+replica/
+.vercel

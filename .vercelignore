@@ -1,0 +1,13 @@
+node_modules
+dist
+backend/.venv
+backend/__pycache__
+replica
+assets
+.git
+.DS_Store
+.env
+.env.*
+start.sh
+README.md
+LICENSE
